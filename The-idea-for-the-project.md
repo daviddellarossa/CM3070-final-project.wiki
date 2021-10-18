@@ -1,1 +1,0 @@
-# The idea for the project
