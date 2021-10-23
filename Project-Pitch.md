@@ -8,11 +8,14 @@ T​his video should cover:
 
 ### The idea for the project
 
-Write content here
+Space invaders meets Quake
+
+
 
 ### Template used
 
-Write content here
+CM3030  Games  Development Project  
+Idea  Title  1:  Arcade  Game 
 
 ### Motivation for the project (why would people want this project?)
 
@@ -20,7 +23,14 @@ Write content here
 
 ### 2-4 examples of similar projects (including, but not limited to, academic papers, examples of commerical or open source software, creative projects), you should evaluate these examples and use them to explain the motivation for the project (e.g. what is missing in these other projects)
 
-Write content here
+Space invaders (Taito, 1978) was the progenitor of an entire arcade sub-genre, called Spaceship shooters, comprising a vast variety of games which, one after one, evolved the initial idea into more articulated mechanics, with a wide variety of enemies and more and more gorgeous graphics.
+The first wave of titles after SI, like Galaxian (Namco, 1979), Moon Cresta (Nichibutsu, 1980), Galaga (Namco 1981) and many more, offered a more various set of enemies, capable of moving in more complex paths, coloured graphics and different levels of increasing difficulty.
+From there, game designers started exploring all the possibilities offered by the more and more powerful machines on the market, producing games with horizontal scrolling, like Scramble (Konami, 1981), Vanguard (SNK, 1981), some emulating more geometrically complex environments, like Zaxxon (Sega, 1982), the first spaceship shooter using an isometric prospective, or Gyruss (Konami, 1983) using a (fake) 3-dimentional prospective.
+In 1984, Capcom released a new game, 1942, a vertical scrolling game, which shows new distinctive characters, more frenetic gameplay, a higher density of enemy, and an higher number of bullets shot by both player and enemies at once. Also, the player could improve its aircraft with powerups spawn in the game. 
+All these characteristics will be emphasized even more in  he games to cometith titles like Terra Cresta (Nichibutsu, 1985)
+
+Batsugun (Toaplan 1993), DonPachi (Cave, 1995), 
+This brand new genre will be known in the following years as ***Bullet Hell***.
 
 
 ## Review criteria
