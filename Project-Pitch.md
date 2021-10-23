@@ -27,10 +27,14 @@ Space invaders (Taito, 1978) was the progenitor of an entire arcade sub-genre, c
 The first wave of titles after SI, like Galaxian (Namco, 1979), Moon Cresta (Nichibutsu, 1980), Galaga (Namco 1981) and many more, offered a more various set of enemies, capable of moving in more complex paths, coloured graphics and different levels of increasing difficulty.
 From there, game designers started exploring all the possibilities offered by the more and more powerful machines on the market, producing games with horizontal scrolling, like Scramble (Konami, 1981), Vanguard (SNK, 1981), some emulating more geometrically complex environments, like Zaxxon (Sega, 1982), the first spaceship shooter using an isometric prospective, or Gyruss (Konami, 1983) using a (fake) 3-dimentional prospective.
 In 1984, Capcom released a new game, 1942, a vertical scrolling game, which shows new distinctive characters, more frenetic gameplay, a higher density of enemy, and an higher number of bullets shot by both player and enemies at once. Also, the player could improve its aircraft with powerups spawn in the game. 
-All these characteristics will be emphasized even more in  he games to cometith titles like Terra Cresta (Nichibutsu, 1985)
 
-Batsugun (Toaplan 1993), DonPachi (Cave, 1995), 
-This brand new genre will be known in the following years as ***Bullet Hell***.
+Gradius (Konami, 1985) and its sequels, where the concept of pick-ups is more integrated in the game mechanics, as the user can choose when to use them at their advantage. This allowed for new tactics in the gameplay.
+
+An important thing, in the evolution of these games, happened at the beginning of the 90's. The advent of 3D games.
+
+In orded to keep their game competitive with the new born genre FPS, the new Spaceship shooter games steered towards emphasizing even more the engagement, with higher difficulty due to more enemies, more bullets, higher game speed, higher ability required by the player to proceed in the game.
+The first of this new breed, thereby named "Bullet Hell", is Batsugun (Toaplan 1993), but many more followed, like DonPachi (Cave, 1995) Mushihimesama (Cave, 2005).
+
 
 
 ## Review criteria
