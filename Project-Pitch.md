@@ -10,6 +10,14 @@ T​his video should cover:
 
 Space invaders meets Quake
 
+A duel in a Quake arena where two little green alien fight for their life? Or two powerful gladiators fight to the death in a two dimentional world like Space invaders? No, nothing like that. But.
+What if a spaceship shooter (like a modern version of Space invaders) is bred with an arena based game (here the parallel with Quake is weak, I know)?
+
+What if the mechanics of a Bullet Hell game are confined within a closed arena where the player has to fight to survive, in a timed match?
+
+What if we could also manage our arsenal like in Doom Eternal, in real-time, and use the most fearsome weapon for the baddest enemy? Collect precious power-ups that improve our fire?
+
+That would be a hell of a game! 
 
 
 ### Template used
