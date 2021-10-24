@@ -10,15 +10,18 @@ T​his video should cover:
 
 `Space invaders` meets `Quake`
 
-A duel in a **Quake** arena where two little green alien fight for their life? Or two powerful gladiators fight to the death in a two dimentional world like Space invaders? No, nothing like that. 
+What's that?
+A duel in a **Quake** arena where two little green aliens fight for their life? 
+Or two powerful gladiators fighting to the death in a two dimentional world like **Space invaders**? 
+No, nothing like that. 
 
 But...
 
-What if a spaceship shooter (like a modern version of **Space Invaders**) is bred with an arena based game (here the parallel with Quake is weak, I know)?
-What if the mechanics of a Bullet Hell game are confined within a closed arena where the player has to fight to survive, in a timed match?
-What if we could also manage our arsenal like in **Doom Eternal**, in real-time, and use the most fearsome weapon for the baddest enemy? Collect precious power-ups that improve our fire?
+What if a spaceship shooter is bred with a fast-action arena-based game?
+What if the mechanics of a Bullet Hell game are unleashed in a closed arena, where the player has to fight to survive against hordes of enemies, in a timed match?
+What if we could also manage our arsenal in real-time, use the most fearsome weapon for the baddest enemy, dodge tons of bullets and collect precious power-ups that sky-rocket our badassness?
 
-That would be a hell of a game! 
+Well yeah, That would be a hell of a game! 
 
 
 ### Template used
@@ -41,8 +44,10 @@ In 1984, Capcom released a new game, **1942**, a vertical scrolling game, which 
 
 An important thing, in the evolution of these games, happened at the beginning of the 90's. The advent of 3D games.
 
-In orded to keep their game competitive with the new born genre FPS, the new Spaceship shooter games steered towards emphasizing even more the engagement, with higher difficulty due to more enemies, more bullets, higher game speed, higher ability required by the player to proceed in the game.
+In order to keep their games competitive with the new born FPS genre, the new Spaceship shooter games steered towards emphasizing even more the engagement, with higher difficulty due to more enemies, more bullets, higher game speed, higher ability required by the player to proceed in the game.
 The first of this new breed, thereby named **_"Bullet Hell"_**, is **Batsugun** (Toaplan 1993), but many more followed, like **DonPachi** (Cave, 1995) **Mushihimesama** (Cave, 2005).
+
+A few titles in the Bullet Hell genre are available on Steam, like **Gimel Dimension**, **Netherspace**, **Techbeat Heart**, **Polybius Invaders**.
 
 **# TODO: Add References to games currently on Steam**
 
