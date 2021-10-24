@@ -12,14 +12,14 @@ T​his video should cover:
 
 What's that?
 A duel in a **Quake** arena where two little green aliens fight for their life? 
-Or two powerful gladiators fighting to the death in a two dimentional world like **Space invaders**? 
+Or two powerful gladiators fighting to the death in a two dimensional world like **Space invaders**? 
 No, nothing like that. 
 
 But...
 
 What if a spaceship shooter is bred with a fast-action arena-based game?
-What if the mechanics of a Bullet Hell game are unleashed in a closed arena, where the player has to fight to survive against hordes of enemies, in a timed match?
-What if we could also manage our arsenal in real-time, use the most fearsome weapon for the baddest enemy, dodge tons of bullets and collect precious power-ups that sky-rocket our badassness?
+What if the mechanics of a Bullet Hell game are unleashed in a closed arena, where the player has to fight to survive against hordes of enemies, in a timed match, through increasingly difficult levels?
+What if we could also manage our arsenal in real-time to build our tactics, use the most fearsome weapon against the baddest enemy, dodge tons of bullets and collect precious power-ups that sky-rocket our badassness?
 
 Well yeah, That would be a hell of a game! 
 
@@ -36,11 +36,12 @@ Write content here
 ### 2-4 examples of similar projects (including, but not limited to, academic papers, examples of commerical or open source software, creative projects), you should evaluate these examples and use them to explain the motivation for the project (e.g. what is missing in these other projects)
 
 **Space invaders** (Taito, 1978) was the progenitor of an entire arcade sub-genre, called Spaceship shooters, comprising a vast variety of games which, one after one, evolved the initial idea into more articulated mechanics, with a wide variety of enemies and more and more gorgeous graphics.
+
 The first wave of titles after Space Invaders, like **Galaxian** (Namco, 1979), **Moon Cresta** (Nichibutsu, 1980), **Galaga** (Namco 1981) and many more, offered a more various set of enemies, capable of moving in more complex paths, coloured graphics and different levels of increasing difficulty.
 From there, game designers started exploring all the possibilities offered by the more and more powerful machines on the market, producing games with horizontal scrolling, like **Scramble** (Konami, 1981), **Vanguard** (SNK, 1981), some emulating more geometrically complex environments, like **Zaxxon** (Sega, 1982), the first spaceship shooter using an isometric prospective, or **Gyruss** (Konami, 1983) using a (fake) 3-dimentional prospective.
-In 1984, Capcom released a new game, **1942**, a vertical scrolling game, which shows new distinctive characters, more frenetic gameplay, a higher density of enemy, and an higher number of bullets shot by both player and enemies at once. Also, the player could improve its aircraft with powerups spawn in the game. 
+In 1984, Capcom released a new game, **1942**, a vertical scrolling game, which shows new distinctive characters, more frenetic gameplay, a higher density of enemies, and an higher number of bullets shot by both player and enemies at once. Also, the player could improve its aircraft with powerups spawn in the game. 
 
-**Gradius **(Konami, 1985) and its sequels, where the concept of pick-ups is more integrated in the game mechanics, as the user can choose when to use them at their advantage. This allowed for new tactics in the gameplay.
+**Gradius** (Konami, 1985) and its sequels, where the concept of pick-ups is more integrated in the game mechanics, as the user can choose when to use them at their advantage. This allowed for new tactics in the gameplay.
 
 An important thing, in the evolution of these games, happened at the beginning of the 90's. The advent of 3D games.
 
