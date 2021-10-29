@@ -1,1 +1,6 @@
-Welcome to the CM3070-final-project wiki!
+# Title
+### Title of the game
+
+# Developer
+David Della Rossa
+
