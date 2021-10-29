@@ -53,6 +53,10 @@ A few titles in the Bullet Hell genre are available on Steam, like **Gimel Dimen
 **# TODO: Add References to games currently on Steam**
 
 
+### Link to the slides for Pitch v1 (for peer review)
+[Pitch v1 slides](https://docs.google.com/presentation/d/1xSV43odgJi47vKxY8R8sJ_YfFY6zo87aBcaHbsFpqVg/edit?usp=sharing)
+
+
 ## Review criteria
 
 1. Does the video display knowledge of the area of study and previous work?
