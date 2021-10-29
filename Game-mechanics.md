@@ -21,6 +21,9 @@
 # Combat
 ### If there is combat or even conflict, how is this specifically modeled
 
+# Tactic approach to combat
+### Describe the best tactics to adopt against certain enemies or in certain situations
+
 # Screen Flow
 ### How each screen is related to every other and a description of the purpose of each screen
 
