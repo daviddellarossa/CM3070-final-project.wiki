@@ -1,11 +1,14 @@
 # Objectives
 ### What are the objectives of the game
 
-# Game Progression
+# Win condition
 
-# Play flow
-### How does the game flow for the game player
+# Game over condition
 
-# Mission/challenge structure
+# Core game mechanic #1
+## Details
+## How it works
 
-# Puzzle structure
+# Core game mechanic #2
+## Details
+## How it works
