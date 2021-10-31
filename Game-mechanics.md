@@ -1,4 +1,4 @@
-# Objectives
+# Game modes
 
 There are three different game modes:
 ## Harvester mode: Make the highest possible score with one life
@@ -34,28 +34,28 @@ If the player dies during this phase, the match ends, but player is still the wi
 ## Character control
 
 ### Movements
-* W - moves forward
-* A - moves left
-* S - moves backward
-* D - moves right
+* **W** - moves forward
+* **A** - moves left
+* **S** - moves backward
+* **D** - moves right
 
 ### Actions
-* Button 1 - Fire weapon
-* Button 2 - Fire alternative action/weapon
-* Button 3 - Enable selection menu
+* **Button 1** - Fire weapon
+* **Button 2** - Fire alternative action/weapon
+* **Button 3** - Enable selection menu
 
 ## Selection procedure enabled by Button 3
 
 When Button 3 is kept down, selection menu opens, time freezes.
 Button 3 pressed remaps other buttons like follows:
 
-* W - Change facing direction to upward (respect to the camera)
-* A - Change facing direction to left
-* S - Change facing direction to downward (respect to the camera)
-* D - Change facing direction to right (respect to the camera)
+* **W** - Change facing direction to upward (respect to the camera)
+* **A** - Change facing direction to left
+* **S** - Change facing direction to downward (respect to the camera)
+* **D** - Change facing direction to right (respect to the camera)
 
-* Button 1 - Select Weapon for Button 1
-* Button 2 - Select action/weapon for Button 2
+* **Button 1** - Select weapon for Button 1
+* **Button 2** - Select action/weapon for Button 2
  
 When Button 3 is released, or after a timeout expires, the selections are applied and time gets flowing again.
 
@@ -65,6 +65,10 @@ When Button 3 is released, or after a timeout expires, the selections are applie
 ## Player interaction pattern
 Single player versus game
 
+
+# Physics
+### How does the physical universe work?
+
 ## Player's fightship control
 
 Movement buttons control player velocity. 
@@ -73,15 +77,12 @@ They do not apply forces to the fightship.
 No inertia is taken into account in movements.
 This is to emphasize speed and snap movements.
 
-# Physics
-### How does the physical universe work?
 
+# Characters
 
-# Economy
-### What is the economy of the game. How does it work
+# Power-ups
 
-# Objects
-### How to pick them up and move them
+# Weapons and enhancements
 
 # Actions
 ### Including whatever switches and buttons are used, interacting with objects, and what means of communication are used
@@ -91,9 +92,6 @@ This is to emphasize speed and snap movements.
 
 ## Tactical approach to combat
 ### Describe the best tactics to adopt against certain enemies or in certain situations
-
-# Screen flow
-### How each screen is related to every other and a description of the purpose of each screen
 
 # Game options
 ### What are the options and how do they affect game play
