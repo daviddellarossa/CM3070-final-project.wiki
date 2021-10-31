@@ -48,9 +48,21 @@ This is to emphasize speed and snap movements.
 
 # Characters
 
+### For each character:
+### Back story
+### Personality
+### Appearance
+### Abilities
+### Relevance in the story
+### Relationship to other characters
+### AI
+
 # Power-ups
+### Describe all power-ups, in which context they are spawned and what effects they have on player
 
 # Weapons and enhancements
+
+### Describe all weapons available for the player, how to obtain them, how to manage them through the HUD
 
 # Actions
 ### Including whatever switches and buttons are used, interacting with objects, and what means of communication are used
