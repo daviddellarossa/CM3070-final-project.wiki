@@ -1,5 +1,5 @@
 # Title
-### Title of the game
+Fightship Arena
 
 # Developer
 David Della Rossa
