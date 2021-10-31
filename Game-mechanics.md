@@ -35,8 +35,6 @@ Single player versus game
 
 
 # Physics
-### How does the physical universe work?
-
 ## Player's fightship control
 
 Movement buttons control player velocity. 
