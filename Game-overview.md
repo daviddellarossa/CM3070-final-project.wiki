@@ -1,4 +1,4 @@
-# Game Title
+# Game title
 
 Fightship Arena
 
