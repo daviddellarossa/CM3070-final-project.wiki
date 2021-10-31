@@ -26,13 +26,13 @@ For example, you could choose one of the following: sports, real-time strategy, 
 
 Bullet Hell, Fast-action arena-based game
 
-# Platform
+# Platforms
 ### In a few words, list the target platforms. You should also indicate which platformis preferred or initial.
 
 * Windows 10
 * WebGL
 
-# Look and Feel
+# Look and feel
 A little bit of art helps sell the idea and puts the readers in the right frame of mind. Use art to convey unique or complex ideas. Screen mock-ups go a long way to express your vision (optional).
 
 References: 
