@@ -56,22 +56,22 @@ This is to emphasize speed and snap movements.
 ### AI
 
 # Power-ups
-### Describe all power-ups, in which context they are spawned and what effects they have on player
+_(Describe all power-ups, in which context they are spawned and what effects they have on player)_
 
 # Weapons and enhancements
 
-### Describe all weapons available for the player, how to obtain them, how to manage them through the HUD
+_(Describe all weapons available for the player, how to obtain them, how to manage them through the HUD)_
 
 # Actions
-### Including whatever switches and buttons are used, interacting with objects, and what means of communication are used
+_(Including whatever switches and buttons are used, interacting with objects, and what means of communication are used)_
 
 # Combat
-### If there is combat or even conflict, how is this specifically modeled
+_(If there is combat or even conflict, how is this specifically modeled)_
 
 ## Tactical approach to combat
-### Describe the best tactics to adopt against certain enemies or in certain situations
+_(Describe the best tactics to adopt against certain enemies or in certain situations)_
 
 # Game options
-### What are the options and how do they affect game play
+_(What are the options and how do they affect game play)_
 
 # Replaying and Saving
