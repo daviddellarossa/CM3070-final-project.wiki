@@ -3,14 +3,14 @@
 ## Menu
 ## Camera model
 # Control system
-### How does the game player control the game. What are the specific commands
+_(How does the game player control the game. What are the specific commands)_
 
 # Screen flow
-### How each screen is related to every other and a description of the purpose of each screen
+_(How each screen is related to every other and a description of the purpose of each screen)_
 
 # Audio, music, sound effects
 
 # Game art
-### Intended style
+_(Intended style)_
 
 # Help system
