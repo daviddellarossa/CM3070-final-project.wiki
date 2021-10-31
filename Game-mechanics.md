@@ -1,13 +1,13 @@
 # Objectives
 
 There are three different game modes:
-## Harvester Mode: Make the highest possible score with one life
+## Harvester mode: Make the highest possible score with one life
 
 Game goes on until player dies.
 
 Player is rewarded with time-bonus-score-multipliers at predefined time-checkpoints.
 
-## Punisher Mode: Defeat all enemies 
+## Punisher mode: Defeat all enemies 
 
 Here the constant is the number of enemies.
 
@@ -17,7 +17,7 @@ The number and composition of enemy waves is predefined for each level.
 
 During gameplay, player can see the number of enemies left to defeat.
 
-## Highlander Mode: Stay alive until the time is over
+## Highlander mode: Stay alive until the time is over
 
 Here, the constant is the time.
 
@@ -89,10 +89,10 @@ This is to emphasize speed and snap movements.
 # Combat
 ### If there is combat or even conflict, how is this specifically modeled
 
-# Tactic approach to combat
+## Tactical approach to combat
 ### Describe the best tactics to adopt against certain enemies or in certain situations
 
-# Screen Flow
+# Screen flow
 ### How each screen is related to every other and a description of the purpose of each screen
 
 # Game options
