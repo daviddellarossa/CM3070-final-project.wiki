@@ -28,10 +28,6 @@ In 1984, Capcom released a new game, 1942, a vertical scrolling game, which show
 higher density of enemies, and an higher number of bullets on the screen. 
 Players can collect various power-ups which improve the aircraft and its weapons.
 
-
-From there, game designers started exploring all the possibilities offered by the more and more powerful machines on the market, producing games with horizontal scrolling, like **Scramble** (Konami, 1981), **Vanguard** (SNK, 1981), some emulating more geometrically complex environments, like **Zaxxon** (Sega, 1982), the first spaceship shooter using an isometric prospective, or **Gyruss** (Konami, 1983) using a (fake) 3-dimentional prospective.
-In 1984, Capcom released a new game, **1942**, a vertical scrolling game, which shows new distinctive characters, more frenetic gameplay, a higher density of enemies, and an higher number of bullets shot by both player and enemies at once. Also, the player could improve its aircraft with powerups spawn in the game. 
-
 Konami released Gradius in 1985, 
 Here the concept of pick-ups is more integrated in the game mechanics, as the user can choose when to use them at their advantage. This opened for new tactics in the gameplay.
 
@@ -78,3 +74,33 @@ _(A little bit of art helps sell the idea and puts the readers in the right fram
 
 # References: 
 [The Anatomy of a Design Document, Part 1](https://www.gamedeveloper.com/design/the-anatomy-of-a-design-document-part-1-documentation-guidelines-for-the-game-concept-and-proposal)
+
+[Game Design Workshop](https://www.gamedesignworkshop.com/)
+
+[Shoot 'em up](https://en.wikipedia.org/wiki/Shoot_'em_up)
+
+[Space invaders](https://en.wikipedia.org/wiki/Space_Invaders)
+
+[Galaxian](https://en.wikipedia.org/wiki/Galaxian)
+
+[Moon Cresta](https://en.wikipedia.org/wiki/Moon_Cresta)
+
+[Galaga](https://en.wikipedia.org/wiki/Galaga)
+
+[Scramble](https://en.wikipedia.org/wiki/Scramble_(video_game))
+
+[Vanguard](https://en.wikipedia.org/wiki/Vanguard_(video_game))
+
+[1942](https://en.wikipedia.org/wiki/1942_(video_game))
+
+[Zaxxon](https://en.wikipedia.org/wiki/Zaxxon)
+
+[Gyruss](https://en.wikipedia.org/wiki/Gyruss)
+
+[Gradius](https://en.wikipedia.org/wiki/Gradius_(video_game))
+
+[Batsugun](https://en.wikipedia.org/wiki/Batsugun)
+
+[DonPachi](https://en.wikipedia.org/wiki/DonPachi)
+
+[Mushihimesama](https://en.wikipedia.org/wiki/Mushihimesama)
