@@ -1,6 +1,6 @@
 # Title
 Fightship Arena
 
-# Developer
+# Design and Development
 David Della Rossa
 
