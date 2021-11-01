@@ -36,10 +36,6 @@ In 1984, Capcom released a new game, 1942, a vertical scrolling game, which show
 higher density of enemies, and an higher number of bullets on the screen. 
 Players can collect various power-ups which improve the aircraft and its weapons.
 
-
-From there, game designers started exploring all the possibilities offered by the more and more powerful machines on the market, producing games with horizontal scrolling, like **Scramble** (Konami, 1981), **Vanguard** (SNK, 1981), some emulating more geometrically complex environments, like **Zaxxon** (Sega, 1982), the first spaceship shooter using an isometric prospective, or **Gyruss** (Konami, 1983) using a (fake) 3-dimentional prospective.
-In 1984, Capcom released a new game, **1942**, a vertical scrolling game, which shows new distinctive characters, more frenetic gameplay, a higher density of enemies, and an higher number of bullets shot by both player and enemies at once. Also, the player could improve its aircraft with powerups spawn in the game. 
-
 Konami released Gradius in 1985, 
 Here the concept of pick-ups is more integrated in the game mechanics, as the user can choose when to use them at their advantage. This opened for new tactics in the gameplay.
 
