@@ -28,7 +28,7 @@ Button 3 pressed remaps other buttons like follows:
 When Button 3 is released, or after a timeout expires, the selections are applied and time gets flowing again.
 
 # Rules
-### What are the rules of the game, both implicit and explicit
+_(What are the rules of the game, both implicit and explicit)_
 
 ## Player interaction pattern
 Single player versus game
@@ -242,9 +242,3 @@ _(Describe the best tactics to adopt against certain enemies or in certain situa
 |Rocket launcher|Rocket|Turrets|Infantry|
 |Serious bomb|Serious bomb ammo|All||
 |Protective shield|Protective shield charger|Pawns|Shielders|
-
-
-# Game options
-_(What are the options and how do they affect game play)_
-
-# Replaying and Saving
