@@ -103,15 +103,84 @@ They float around in the arena. If two turrets come in short range, they can for
 # Power-ups
 _(Describe all power-ups, in which context they are spawned and what effects they have on player)_
 
-## Multiplier
+## Score multiplier
+The initial score multiplier for the player's score is 1.
+Each score multiplier powerup increases the total score multiplier, applied to the score gained from each enemy destroyed, by a certain factor.
 
-## Energy
+### M+1
+Increases the total score multiplier by 1%
+
+### M+10
+Increases the total score multiplier by 10%
+
+### M+100
+Increases the total score multiplier by 100%
+
+## Energy charger
+
+The maximum level of Energy owned by the player is x (x is set level by level).
+
+### E/100
+Increases the total energy by x/100, up to a maximum of x.
+
+### E/10
+Increases the total energy by x/10, up to a maximum of x.
+
+### E/1
+Increases the total energy by x/1, up to a maximum of x.
+
+## Fire-flow charger
+
+The maximum level of Fire-cells owned by the player is x (x is set level by level).
+
+### FF/100
+Increases the total Fire-cells by x/100, up to a maximum of x.
+
+### FF/10
+Increases the total Fire-cells by x/10, up to a maximum of x.
+
+### FF/1
+Increases the total Fire-cells by x/1, up to a maximum of x.
 
 ## Plasma-Beam charger
 
-## Protective shield
+The maximum level of Plasma-cells owned by the player is x (x is set level by level).
 
+### PB/100
+Increases the total Plasma-cellsby x/100, up to a maximum of x.
 
+### PB/10
+Increases the total Plasma-cells by x/10, up to a maximum of x.
+
+### PB/1
+Increases the total Plasma-cells by x/1, up to a maximum of x.
+
+## Protective shield charger
+
+The maximum level of Protective shield cells owned by the player is x (seconds of continuous use) (x is set level by level).
+
+### PS/5
+Increases the Protective shield by x/5, up to a maximum of x.
+
+### PS/1
+Increases the Protective shield by x, up to a maximum of x.
+
+## Rocket Ammunition
+
+The maximum number of rockets owned by the player is x (x is set level by level)
+
+### RL1
+Increases the number of rockets by 1, up to a maximum or x.
+
+### RL5
+Increases the number of rockets by 5, up to a maximum of x.
+
+## Serious bomb
+The maximum number of rockets carried over by the player is x.
+Additional extra bombs can be spawned occasionally in certain levels and can be collected by the player
+
+### SB1
+Increases the number of Serious bombs owned by the player by 1.
 
 # Weapons and enhancements
 
@@ -123,25 +192,38 @@ Ammunitions and energy are left in the arena by some enemies on destruction, but
 ## Multi-cannon
 Fires a continuous stream of energy bullets. The shape of the stream and the number of bullets fired in the unit of time changes based on the power-ups collected. 
 Player starts with a double multi-cannon (two streams of bullets).
-Multi-cannon requires energy cells, which are released by some enemies on destruction.
-_(Specify which power-ups)_
+
+Ammunitions are provided collecting Energy charger power-ups
+
 
 ## Fire-flow
 Fires a continuous fire beam. If the fire-flow hits certain objects or certain types of enemies, it keeps flowing all around those objects.
 
+Ammunitions are provided collecting Rocket Launcher Ammunition power-ups.
+
+
 ## Rocket-launcher
 Pressing the fire button, launches one single rocket; releasing the fire button the rocket explodes, damaging all enemies around. This is useful to destroy certain types of enemies provided with a protective shield.
 
+Ammunitions are provided collecting Rocket Launcher Ammunition power-ups.
+
 ## Plasma-wiper
 Pressing the fire button, this weapon fires at the closes enemy to the player and from there it spreads to other enemies around. After a short time, all the enemies touched by the plasma-beam explode in a blast that can damage other enemies around even though they were not touched by the plasma-wiper's beam. During the plasma-beam action, all enemies touched by it are slowed down.
+
+Ammunitions are provided collecting Plasma-Beam charger power-ups.
 
 Short-medium-range weapon
 
 ## Serious bomb
 This weapon is capable of completely clearing up the screen from all enemies.
 
+Occasionally extra Serious bomb ammunition power-ups are spawn in certain levels.
+
 ## Protective shield
 Enables a protective shield all around the player's fightship that stops enemy weapons and pushes enemies away on contact.
+There is a maximum amount of seconds per level allowed for the Protective shield. This varies from level to level.
+
+The shield Protective shield can be replenished collecting Protective shield charger power-ups.
 
 # Actions
 _(Including whatever switches and buttons are used, interacting with objects, and what means of communication are used)_
@@ -151,6 +233,16 @@ _(If there is combat or even conflict, how is this specifically modeled)_
 
 ## Tactical approach to combat
 _(Describe the best tactics to adopt against certain enemies or in certain situations)_
+
+|Weapon |Ammo power-up |More Effective on |Less effective on |
+|-|-|-|-|
+| Multi-cannon| Energy charger| Pawns|Shielders |
+|Fire-flow|Fire-flow charger|Infantry|Pawns|
+|Plasma-wiper|Plasma charger|Shielders|Turrets|
+|Rocket launcher|Rocket|Turrets|Infantry|
+|Serious bomb|Serious bomb ammo|All||
+|Protective shield|Protective shield charger|Pawns|Shielders|
+
 
 # Game options
 _(What are the options and how do they affect game play)_
