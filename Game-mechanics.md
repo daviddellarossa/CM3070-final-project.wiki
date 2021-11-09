@@ -55,6 +55,47 @@ This is to emphasize speed and snap movements.
 ### Relationship to other characters
 ### AI
 
+Strength: how tough the enemy is to kill. Low, medium, high.
+Speed: how fast it moves. Low, medium, high.
+Weapon: which weapon is equipped with
+
+## Enemy type 1
+Pawns. Spawn in high numbers and head to the player's fightship, with the intent of colliding with it and destroy it.
+
+They can be dangerous as they move in high number towards the player from different directions with the intent of surrounding it.
+
+A variant of type 1 is able to scatter around when shot by the player, trying to dodge player's shots.
+
+* Strength: low
+* Speed: high
+* Weapon: none
+
+## Enemy type 2
+Infantry. Spawn in moderate numbers and stand where they are, floating around and shooting at the player's.
+
+Not to dangerous per-se. They can become insidious when the player is dealing with other enemies, as they keep shooting
+
+* Strength: low
+* Speed: low
+* Weapon: low-rate cannon
+
+## Enemy type 3
+Shielder. Spawn in small groups. They are equipped with a protective shield and are able to proceed like a roman testudo formation, protecting other enemies behind them, while moving towards the player.
+
+If the formation is damaged, they rearrange closing ranks.
+
+If alone, they proceed towards the player with kamikaze intent. Other enemies can follow along, protected by their shield.
+
+* Strength: high front-side, low back-side
+* Speed: medium
+* Weapon: protective shield
+
+## Enemy type 4
+Turrets. Equipped by a short range weapon which can damage the player (or slow it down if in range) if it comes too close. They float around the arena. If two turrets come in short range, they can form an energy wall where the player cannot pass through and which stop player's bullets. Destroying one turret would destroy the wall.
+Strength: high
+Speed: low
+Weapon: Can temporary cripple player's weapons or abilities. Form an energy wall that can stop player's shots.
+
 # Power-ups
 _(Describe all power-ups, in which context they are spawned and what effects they have on player)_
 
@@ -70,11 +111,15 @@ Fires a continuous stream of energy bullets. The shape of the stream and the num
 Player starts with a double multi-cannon (two streams of bullets).
 Multi-cannon requires energy cells, which are released by some enemies on destruction.
 _(Specify which power-ups)_
+
 ## Fire-flow
 Fires a continuous fire beam. If the fire-flow hits certain objects or certain types of enemies, it keeps flowing all around those objects.
 
-## Rocket-launcher.
+## Rocket-launcher
 Pressing the fire button, launches one single rocket; releasing the fire button the rocket explodes, damaging all enemies around. This is useful to destroy certain types of enemies provided with a protective shield.
+
+## Plasma-wiper
+Pressing the fire button, this weapon fires at the closes enemy to the player and from there it spreads to other enemies around. After a short time, all the enemies affected explode in a blast that can damage other enemies around even though they were not touched by the plasma-wiper's beam.
 
 ## Serious bomb
 This weapon is capable of completely clearing up the screen from all enemies.
