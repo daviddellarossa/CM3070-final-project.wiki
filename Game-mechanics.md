@@ -95,14 +95,14 @@ If alone, they proceed towards the player with kamikaze intent. Other enemies ca
 * Power-up: multiplier, protective shield
 
 ## Enemy type 4
-Turrets. Equipped by a short range weapon which can damage the player (or slow it down if in range) if it comes too close. 
+Turrets. Equipped by a short range plasma-beam weapon which can damage the player (or slow it down if in range) if it comes too close. 
 
 They float around the arena. If two turrets come in short range, they can form an energy wall where the player cannot pass through and which stop player's bullets. Destroying one turret would destroy the wall.
 
 * Strength: high
 * Speed: low
-* Weapon: Can temporary cripple player's weapons or abilities. Form an energy wall that can stop player's shots.
-* Power-up: multiplier, 
+* Weapon: Plasma-beam. Cripple player's ability to move, dragging away its energy, until player is destroyed. Form an energy wall that can stop player's shots.
+* Power-up: multiplier, plasma-beam charger
 
 # Power-ups
 _(Describe all power-ups, in which context they are spawned and what effects they have on player)_
@@ -127,7 +127,9 @@ Fires a continuous fire beam. If the fire-flow hits certain objects or certain t
 Pressing the fire button, launches one single rocket; releasing the fire button the rocket explodes, damaging all enemies around. This is useful to destroy certain types of enemies provided with a protective shield.
 
 ## Plasma-wiper
-Pressing the fire button, this weapon fires at the closes enemy to the player and from there it spreads to other enemies around. After a short time, all the enemies affected explode in a blast that can damage other enemies around even though they were not touched by the plasma-wiper's beam.
+Pressing the fire button, this weapon fires at the closes enemy to the player and from there it spreads to other enemies around. After a short time, all the enemies touched by the plasma-beam explode in a blast that can damage other enemies around even though they were not touched by the plasma-wiper's beam. During the plasma-beam action, all enemies touched by it are slowed down.
+
+Short-medium-range weapon
 
 ## Serious bomb
 This weapon is capable of completely clearing up the screen from all enemies.
