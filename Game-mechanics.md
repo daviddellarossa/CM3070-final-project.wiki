@@ -46,22 +46,18 @@ This is to emphasize speed and snap movements.
 
 # Characters
 
-### For each character:
-### Back story
-### Personality
-### Appearance
-### Abilities
-### Relevance in the story
-### Relationship to other characters
-### AI
+_(For each character: Back story, Personality Appearance, Abilities, Relevance in the story, Relationship to other characters, AI)_
 
 Strength: how tough the enemy is to kill. Low, medium, high.
+
 Speed: how fast it moves. Low, medium, high.
+
 Weapon: which weapon is equipped with
+
 Power-up: which power-up the enemy leaves behind when destroyed
 
-## Enemy type 1
-Pawns. Spawn in high numbers and head to the player's fightship, with the intent of colliding with it and destroy it.
+## Enemy type 1: Pawn
+Spawn in high numbers and head to the player's fightship, with the intent of colliding with it and destroy it.
 
 They can be dangerous as they move in high number towards the player from different directions with the intent of surrounding it.
 
@@ -72,8 +68,8 @@ A variant of type 1 is able to scatter around when shot by the player, trying to
 * Weapon: none
 * Power-up: multiplier, energy
 
-## Enemy type 2
-Infantry. Spawn in moderate numbers and stand where they are, floating around and shooting at the player's.
+## Enemy type 2: Infantry
+Spawn in moderate numbers and stand where they are, floating around and shooting at the player's.
 
 Not to dangerous per-se. They can become insidious when the player is dealing with other enemies, as they keep shooting
 
@@ -82,8 +78,8 @@ Not to dangerous per-se. They can become insidious when the player is dealing wi
 * Weapon: low-rate cannon
 * Power-up: multiplier, energy
 
-## Enemy type 3
-Shielder. Spawn in small groups. They are equipped with a protective shield and are able to proceed like a roman testudo formation, protecting other enemies behind them, while moving towards the player.
+## Enemy type 3: Shielder
+Spawn in small groups. They are equipped with a protective shield and are able to proceed like a roman testudo formation, protecting other enemies behind them, while moving towards the player.
 
 If the formation is damaged, they rearrange closing ranks.
 
@@ -94,10 +90,10 @@ If alone, they proceed towards the player with kamikaze intent. Other enemies ca
 * Weapon: protective shield
 * Power-up: multiplier, protective shield
 
-## Enemy type 4
-Turrets. Equipped by a short range plasma-beam weapon which can damage the player (or slow it down if in range) if it comes too close. 
+## Enemy type 4: Turret
+Equipped by a short range plasma-beam weapon which can damage the player and slow it down in its movements, if it comes too close. 
 
-They float around the arena. If two turrets come in short range, they can form an energy wall where the player cannot pass through and which stop player's bullets. Destroying one turret would destroy the wall.
+They float around in the arena. If two turrets come in short range, they can form an energy wall where the player cannot pass through and which stop player's bullets. Destroying one turret would destroy the wall.
 
 * Strength: high
 * Speed: low
@@ -106,6 +102,16 @@ They float around the arena. If two turrets come in short range, they can form a
 
 # Power-ups
 _(Describe all power-ups, in which context they are spawned and what effects they have on player)_
+
+## Multiplier
+
+## Energy
+
+## Plasma-Beam charger
+
+## Protective shield
+
+
 
 # Weapons and enhancements
 
