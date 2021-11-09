@@ -62,6 +62,26 @@ _(Describe all power-ups, in which context they are spawned and what effects the
 
 _(Describe all weapons available for the player, how to obtain them, how to manage them through the HUD)_
 
+Player starts with only one/two weapons, plus a limited quantity of Serious bomb and Protective shield, but can acquire more during the gameplay.
+Ammunitions and energy are left in the arena by some enemies on destruction, but in each arena there is an area where the player can go and have certain weapons and energy recharged.
+
+## Multi-cannon
+Fires a continuous stream of energy bullets. The shape of the stream and the number of bullets fired in the unit of time changes based on the power-ups collected. 
+Player starts with a double multi-cannon (two streams of bullets).
+Multi-cannon requires energy cells, which are released by some enemies on destruction.
+_(Specify which power-ups)_
+## Fire-flow
+Fires a continuous fire beam. If the fire-flow hits certain objects or certain types of enemies, it keeps flowing all around those objects.
+
+## Rocket-launcher.
+Pressing the fire button, launches one single rocket; releasing the fire button the rocket explodes, damaging all enemies around. This is useful to destroy certain types of enemies provided with a protective shield.
+
+## Serious bomb
+This weapon is capable of completely clearing up the screen from all enemies.
+
+## Protective shield
+Enables a protective shield all around the player's fightship that stops enemy weapons and pushes enemies away on contact.
+
 # Actions
 _(Including whatever switches and buttons are used, interacting with objects, and what means of communication are used)_
 
