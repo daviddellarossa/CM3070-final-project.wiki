@@ -5,7 +5,7 @@ Fightship Arena
 # Game concept
 _(Describe in one sentence the game in an excited manner. Include the title, the genre, direction, edge, settings and any other meaningful bits of information that cannot wait until the next sentence. The edge is what's going to set this game apart from the other games in the genre.)_
 
-**Bullet Arena** is a fast-action manic shooter game, where the player fights in a closed arena against hordes of hostile spaceships, in a time match, managing the weapon arsenal in real-time and building complex tactics against enemies.
+**Fightship Arena** is a fast-action manic shooter game, where the player fights in a closed arena against hordes of hostile spaceships, in a time match, managing the weapon arsenal in real-time and building complex tactics against enemies.
 
 # Target audience
 
