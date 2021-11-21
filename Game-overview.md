@@ -36,7 +36,7 @@ The advent of 3D games.
 
 In order to keep their games competitive with the new born FPS genre, the new Spaceship shooter games steered towards emphasizing even more the player engagement, 
 All is moving towards Extreme: more enemies, more bullets, higher game speed, higher ability required by the player to proceed in the game.
-This triggered a shift in the audience, though. Many casual players found this type of games too difficult, too overwhelming, too frenetic. On the other side, this attracted more dedicated and competitive players, thrilled by the more adrenalinic experience this games had to offer.
+This triggered a shift in the audience, though. Many casual players found this type of game too difficult, too overwhelming, too frenetic. On the other side, this attracted more dedicated and competitive players, thrilled by the more adrenalinic experience these games had to offer.
 
 The first of this new breed, thereby named **_Bullet Hell_**, or **_Manic Shooters_**, is **Batsugun** (Toaplan 1993), but many more followed, like **DonPachi** (Cave, 1995) or **Mushihimesama** (Cave, 2005)and many more.
 
