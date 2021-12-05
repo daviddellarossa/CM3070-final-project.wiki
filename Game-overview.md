@@ -8,6 +8,17 @@ _(Describe in one sentence the game in an excited manner. Include the title, the
 **Fightship Arena** is a fast-action manic shooter game, where the player fights in a closed arena against hordes of hostile spaceships, in a time match, managing the weapon arsenal in real-time and building complex tactics against enemies.
 
 # Target audience
+## The "Competitor"
+Competitor gamers are defined as those gamers that play to best other gamers.
+The time-limited fights in a close arena, the high number of enemies to defeat, the score system based on score-multiplicators that increase the more the player stays alive, make the experience rewarding and satisfying for this kind of gamers.
+A high-score table will list the best players names and their final score, incentivising players to do more and better.
+## The "Achiever"
+Achiever gamers are defined as those gamers that play to reach the highes levels of a tournament or a ladder and ar incentivised by the progressive achievements earned during the game.
+The power-up system will reward their successes with more weapons and add-ons, giving a percentage of completion (in terms of add-ons collected) at the end of each battle, and giving players the change of replaying the same level in order to achieve better scores.
+## The "Matusalem"
+Matusalem was the longest-lived person in the Bible. He lived for 969 years.
+Here, by Matusalem gamer, I refer to those older gamers (like me) lucky enough to have the chance to play the ancestors of this game directly on those big wooden cabinets of the 80's.
+Hopefully they will feel the same thrill, or just a little bit of it, or just that nice feeling of "Next time I'll do it better!", that made them put another coin in.
 
 # Background
 _(Expand upon other products, projects, licenses, or other properties that may be mentioned in the introduction. It is optional. This section is important for licensed properties and sequels and concepts with strong influences from previously released titles in the same genre.)_
