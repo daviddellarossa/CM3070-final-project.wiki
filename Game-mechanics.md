@@ -57,7 +57,7 @@ Weapon: which weapon is equipped with
 Power-up: which power-up the enemy leaves behind when destroyed
 
 ## Enemy type 1: Pawn
-Spawn in high numbers and head to the player's fightship, with the intent of colliding with it and destroy it.
+Spawn in high numbers and head to the player's fightship, with the intent of colliding with it and destroying it.
 
 They can be dangerous as they move in high number towards the player from different directions with the intent of surrounding it.
 
@@ -91,9 +91,9 @@ If alone, they proceed towards the player with kamikaze intent. Other enemies ca
 * Power-up: multiplier, protective shield
 
 ## Enemy type 4: Turret
-Equipped by a short range plasma-beam weapon which can damage the player and slow it down in its movements, if it comes too close. 
+Equipped with a short range plasma-beam weapon which can damage the player and slow it down in its movements, if it comes too close. 
 
-They float around in the arena. If two turrets come in short range, they can form an energy wall where the player cannot pass through and which stop player's bullets. Destroying one turret would destroy the wall.
+They float around in the arena. If two turrets come in short range, they can form an energy wall where the player cannot pass through and which stops player's bullets. Destroying one turret would destroy the wall.
 
 * Strength: high
 * Speed: low
