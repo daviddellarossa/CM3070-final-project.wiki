@@ -71,7 +71,7 @@ A variant of type 1 is able to scatter around when shot by the player, trying to
 ## Enemy type 2: Infantry
 Spawn in moderate numbers and stand where they are, floating around and shooting at the player's.
 
-Not to dangerous per-se. They can become insidious when the player is dealing with other enemies, as they keep shooting
+Not too dangerous per-se. They can become insidious when the player is dealing with other enemies, as they keep shooting
 
 * Strength: low
 * Speed: low
