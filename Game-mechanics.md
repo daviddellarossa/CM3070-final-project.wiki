@@ -187,19 +187,19 @@ Increases the number of Serious bombs owned by the player by 1.
 _(Describe all weapons available for the player, how to obtain them, how to manage them through the HUD)_
 
 Player starts with only one/two weapons, plus a limited quantity of Serious bomb and Protective shield, but can acquire more during the gameplay.
-Ammunitions and energy are left in the arena by some enemies on destruction, but in each arena there is an area where the player can go and have certain weapons and energy recharged.
+Ammunition and energy are left in the arena by some enemies on destruction, but in each arena there is an area where the player can go and have certain weapons and energy recharged.
 
 ## Multi-cannon
 Fires a continuous stream of energy bullets. The shape of the stream and the number of bullets fired in the unit of time changes based on the power-ups collected. 
 Player starts with a double multi-cannon (two streams of bullets).
 
-Ammunitions are provided collecting Energy charger power-ups
+Ammunition is provided collecting Energy charger power-ups
 
 
 ## Fire-flow
 Fires a continuous fire beam. If the fire-flow hits certain objects or certain types of enemies, it keeps flowing all around those objects.
 
-Ammunitions are provided collecting Rocket Launcher Ammunition power-ups.
+Ammunition is provided collecting Rocket Launcher Ammunition power-ups.
 
 
 ## Rocket-launcher
@@ -208,7 +208,7 @@ Pressing the fire button, launches one single rocket; releasing the fire button 
 Ammunitions are provided collecting Rocket Launcher Ammunition power-ups.
 
 ## Plasma-wiper
-Pressing the fire button, this weapon fires at the closes enemy to the player and from there it spreads to other enemies around. After a short time, all the enemies touched by the plasma-beam explode in a blast that can damage other enemies around even though they were not touched by the plasma-wiper's beam. During the plasma-beam action, all enemies touched by it are slowed down.
+Pressing the fire button, this weapon fires at the closest enemy to the player and from there it spreads to other enemies around. After a short time, all the enemies touched by the plasma-beam explode in a blast that can damage other enemies around even though they were not touched by the plasma-wiper's beam. During the plasma-beam action, all enemies touched by it are slowed down.
 
 Ammunitions are provided collecting Plasma-Beam charger power-ups.
 
